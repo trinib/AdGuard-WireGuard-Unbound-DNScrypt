@@ -475,6 +475,8 @@ sudo tail -f /var/log/dnscrypt-proxy/query.log
  
 [dnscheck tools](https://dnscheck.tools/) - inspect your dns resolvers (DNSSEC using ECDSA P-256,DNSSEC using ECDSA P-384,DNSSEC using Ed25519)
 
+[AnonymFlow DNS leak test](https://www.anonymflow.com/en/tools/dns-leak-test) - names each resolver that answered, with its network and country, so you can confirm queries exit through your WireGuard tunnel and not your ISP
+
 **[<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Symbols/Up%20Button.webp" alt="Up Button" width="25" height="25" /> Return to contents <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Symbols/Up%20Button.webp" alt="Up Button" width="25" height="25" />](#table-of-contents)**
 
 #
